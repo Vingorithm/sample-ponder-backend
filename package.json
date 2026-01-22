@@ -1,0 +1,19 @@
+{
+  "name": "web3-fullstack",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ponder dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ponder": "^0.16.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10"
+  }
+}

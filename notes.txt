@@ -1,0 +1,22 @@
+Project ini pake Ponder sebagai blockchain indexer buat:
+- baca event smart contract di Ethereum Sepolia
+- nyimpen hasilnya ke database PostgreSQL lokal (pglite)
+- nyediain API (Hono) buat akses data
+
+cara run:
+npm install
+npx ponder codegen
+npm run dev
+
+struktur project
+web3-fullstack/
+├─ ponder.config.ts        # Konfigurasi chain & contract
+├─ ponder.schema.ts        # Schema database
+├─ ponder-env.d.ts         # Auto-generated types
+├─ src/
+│  ├─ index.ts             # Indexer / event handler
+│  └─ api/
+│     └─ index.ts          # API (Hono)
+├─ .env                    # Environment variables
+├─ package.json
+└─ tsconfig.json
